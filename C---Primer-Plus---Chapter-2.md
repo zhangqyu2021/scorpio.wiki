@@ -42,7 +42,7 @@ int main()
 
 void timer(int h, int m)
 {
-    std::cout << "Time: " << h << ":" << m << std::endl;
+    cout << "Time: " << h << ":" << m << endl;
 }
 
 ```
